@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\migrations\\20260430120817_renameordermasteridtoorderid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\migrations\\20260430120817_renameordermasteridtoorderid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\ebtities\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\ebtities\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120308_FixForeignKeyOrderDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120308_FixForeignKeyOrderDetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Migrations\\20260430113754_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OrderManagementAPIWITHCoreSIR\\Migrations\\20260430113754_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\dal\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\dal\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\repository\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\repository\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|d:\\1292356\\26vusiulcode\\netcoreapi\\ordermanagementapiwithcoresir\\ordermanagementapiwithcoresir\\ebtities\\ordermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB423A6F-65C4-42C8-8D4D-16AE77956CF9}|OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR.csproj|solutionrelative:ordermanagementapiwithcoresir\\ebtities\\ordermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260430120817_RenameOrderMasterIdToOrderId.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120817_RenameOrderMasterIdToOrderId.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120817_RenameOrderMasterIdToOrderId.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120817_RenameOrderMasterIdToOrderId.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120817_RenameOrderMasterIdToOrderId.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:08:17.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260430113754_initialcreate.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Migrations\\20260430113754_initialcreate.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Migrations\\20260430113754_initialcreate.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Migrations\\20260430113754_initialcreate.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Migrations\\20260430113754_initialcreate.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T11:37:55.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:32:27.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Services\\OrderService.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Services\\OrderService.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Services\\OrderService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:21:32.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Services\\IOrderService.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Services\\IOrderService.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:20:08.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Repository\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Repository\\OrderRepository.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Repository\\OrderRepository.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Repository\\OrderRepository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADgvyoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:04:41.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Program.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Program.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Program.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T09:51:08.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Ebtities\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Ebtities\\OrderDetail.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Ebtities\\OrderDetail.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Ebtities\\OrderDetail.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T09:37:11.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260430120308_FixForeignKeyOrderDetail.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120308_FixForeignKeyOrderDetail.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120308_FixForeignKeyOrderDetail.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120308_FixForeignKeyOrderDetail.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Migrations\\20260430120308_FixForeignKeyOrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:03:09.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\appsettings.json",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\appsettings.json",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\appsettings.json",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-30T09:32:17.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyDbContext.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\DAL\\MyDbContext.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\DAL\\MyDbContext.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\DAL\\MyDbContext.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\DAL\\MyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T09:45:25.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Repository\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Repository\\IOrderRepository.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Repository\\IOrderRepository.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Repository\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:01:37.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderMaster.cs",
+              "DocumentMoniker": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Ebtities\\OrderMaster.cs",
+              "RelativeDocumentMoniker": "OrderManagementAPIWITHCoreSIR\\Ebtities\\OrderMaster.cs",
+              "ToolTip": "D:\\1292356\\26VusiulCode\\NetCOreAPI\\OrderManagementAPIWITHCoreSIR\\OrderManagementAPIWITHCoreSIR\\Ebtities\\OrderMaster.cs",
+              "RelativeToolTip": "OrderManagementAPIWITHCoreSIR\\Ebtities\\OrderMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T09:34:45.384Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
